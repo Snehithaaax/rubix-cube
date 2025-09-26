@@ -1,0 +1,73 @@
+body {
+  font-family: 'Franklin Gothic Medium', sans-serif sans-serif;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+#container {
+  margin: 20px auto;
+  border: none;
+}
+
+.operations {
+  margin-top: 30px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  background: #55879a;
+  color: white;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+button:hover {
+  background: #8ed3f0;
+  color: #000;
+}
+
+/* Cube visual styling */
+/* elements dynamically displayed by the javascript*/
+.cube-net {
+  display: inline-block;
+  border: none;
+  
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+}
+
+.face {
+  display: grid;
+  grid-template-columns: repeat(3, 30px);
+  grid-template-rows: repeat(3, 30px);
+  margin: 3px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+
+.smallsq {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #000;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+  background: #fff; /* white for contrast */
+  color: black;     /* numbers visible */
+}
+
+
+
+.empty {
+  width: 100px;
+  height: 100px;
+}
